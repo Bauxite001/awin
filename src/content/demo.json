@@ -1,0 +1,885 @@
+{
+  "settings": {
+    "hero_heading": "Every room needs an anchor.",
+    "hero_line": "Interior design and decoration for homes and workplaces in Nigeria.",
+    "intro": "We find the one thing that holds a room together, then build the rest around it.",
+    "intro_note": "It might be a wall, a table or the way light falls in the afternoon. Once it is right, the colours, furniture and finishes have something to answer to.",
+    "anchor_heading": "Find the anchor",
+    "work_heading": "Rooms that hold their ground",
+    "services_heading": "What we do with four walls",
+    "start_heading": "How to start",
+    "step_one_title": "Send the room",
+    "step_one_text": "A few photos or a floor plan on WhatsApp is enough to begin.",
+    "step_two_title": "Talk it through",
+    "step_two_text": "Tell us how you use the room, what you like and what has to stay.",
+    "step_three_title": "Agree the plan",
+    "step_three_text": "We discuss the direction together before any work begins.",
+    "contact_heading": "Show us your four walls",
+    "contact_text": "Tell us about the space and what you want from it. We will reply on WhatsApp to arrange a consultation.",
+    "contact_image": {
+      "path": "/demo/smoked-oak-kitchen-arrangement.jpg",
+      "alt": "White and brown pots with green branches on a stone island",
+      "width": 721,
+      "height": 687,
+      "fx": 50,
+      "fy": 50
+    },
+    "whatsapp": "+2348036116998",
+    "whatsapp_message": "Hello Anchored Walls Interiors, I came across your website and would like to discuss an interior design project.",
+    "email": "",
+    "address": "",
+    "instagram": ""
+  },
+  "categories": [
+    {
+      "id": "00000001-0000-4000-8000-000000000001",
+      "slug": "living-rooms",
+      "name": "Living rooms",
+      "singular": "Living room",
+      "sort": 1
+    },
+    {
+      "id": "00000001-0000-4000-8000-000000000002",
+      "slug": "bedrooms",
+      "name": "Bedrooms",
+      "singular": "Bedroom",
+      "sort": 2
+    },
+    {
+      "id": "00000001-0000-4000-8000-000000000003",
+      "slug": "kitchens",
+      "name": "Kitchens",
+      "singular": "Kitchen",
+      "sort": 3
+    },
+    {
+      "id": "00000001-0000-4000-8000-000000000004",
+      "slug": "dining",
+      "name": "Dining",
+      "singular": "Dining room",
+      "sort": 4
+    },
+    {
+      "id": "00000001-0000-4000-8000-000000000005",
+      "slug": "bathrooms",
+      "name": "Bathrooms",
+      "singular": "Bathroom",
+      "sort": 5
+    },
+    {
+      "id": "00000001-0000-4000-8000-000000000006",
+      "slug": "wellness",
+      "name": "Wellness",
+      "singular": "Wellness",
+      "sort": 6
+    }
+  ],
+  "projects": [
+    {
+      "id": "00000003-0000-4000-9000-000000000001",
+      "slug": "night-bedroom",
+      "title": "Night Bedroom",
+      "category_id": "00000001-0000-4000-8000-000000000002",
+      "anchor": "The dark wall",
+      "anchor_note": "One charcoal wall holds the pale bed, the brass and the lamplight in place.",
+      "anchor_x": 32,
+      "anchor_y": 34,
+      "summary": "A bedroom made for evening: dark behind, soft in front, with small pools of warm light.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/charcoal-city-bedroom.jpg",
+          "alt": "Bedroom with a charcoal wall, a channelled pale bed and a brass light",
+          "width": 2560,
+          "height": 2560,
+          "fx": 45,
+          "fy": 58,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/charcoal-city-bedroom-light.jpg",
+          "alt": "Brass ceiling light with bare bulbs",
+          "width": 927,
+          "height": 927,
+          "fx": 50,
+          "fy": 50,
+          "label": "Light",
+          "note": "A brass fitting with bare bulbs, hung as the one bright shape against the dark wall."
+        },
+        {
+          "path": "/demo/charcoal-city-bedroom-texture.jpg",
+          "alt": "Pale layered bedding and cushions",
+          "width": 1134,
+          "height": 824,
+          "fx": 50,
+          "fy": 50,
+          "label": "Texture",
+          "note": "Channelled upholstery, soft bedding and a mix of cushions."
+        },
+        {
+          "path": "/demo/charcoal-city-bedroom-bedside.jpg",
+          "alt": "Bedside table with a lit lamp and white flowers",
+          "width": 875,
+          "height": 1030,
+          "fx": 50,
+          "fy": 50,
+          "label": "Styling",
+          "note": "A low lamp, white flowers and nothing else."
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "is_demo": true,
+      "sort": 1
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000002",
+      "slug": "stone-and-smoke-kitchen",
+      "title": "Stone and Smoke Kitchen",
+      "category_id": "00000001-0000-4000-8000-000000000003",
+      "anchor": "The oak hood",
+      "anchor_note": "Smoked oak rises to the ceiling, and the cabinets and shelves line up from it on both sides.",
+      "anchor_x": 54,
+      "anchor_y": 20,
+      "summary": "Smoked oak and veined stone, lit from under the cabinets so the stone glows after dark.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/smoked-oak-kitchen.jpg",
+          "alt": "Kitchen in smoked oak and veined stone with warm light under the cabinets",
+          "width": 2560,
+          "height": 1706,
+          "fx": 56,
+          "fy": 50,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/smoked-oak-kitchen-arrangement.jpg",
+          "alt": "White and brown pots with green branches on a stone island",
+          "width": 721,
+          "height": 687,
+          "fx": 50,
+          "fy": 50,
+          "label": "Styling",
+          "note": "Two pots and one branch on the island. The stone behind is pattern enough."
+        },
+        {
+          "path": "/demo/smoked-oak-kitchen-shelf.jpg",
+          "alt": "Open shelf with ceramics and a trailing plant",
+          "width": 309,
+          "height": 447,
+          "fx": 50,
+          "fy": 50,
+          "label": "Texture",
+          "note": "Open shelves break up the cabinets and give small pieces a place."
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "is_demo": true,
+      "sort": 2
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000003",
+      "slug": "stone-room",
+      "title": "Stone Room",
+      "category_id": "00000001-0000-4000-8000-000000000005",
+      "anchor": "The timber block",
+      "anchor_note": "One warm block of timber floats in a room that is otherwise all stone.",
+      "anchor_x": 66,
+      "anchor_y": 70,
+      "summary": "Large stone tiles wrap the walls and floor. Black fittings draw the lines.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/stone-timber-bathroom.jpg",
+          "alt": "Bathroom in stone tile with a timber vanity and an oval black-framed mirror",
+          "width": 1703,
+          "height": 2560,
+          "fx": 55,
+          "fy": 55,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/stone-timber-bathroom-vanity.jpg",
+          "alt": "Black basin top over timber drawers",
+          "width": 926,
+          "height": 876,
+          "fx": 50,
+          "fy": 50,
+          "label": "Finishes",
+          "note": "A matt black top over timber drawers."
+        },
+        {
+          "path": "/demo/stone-timber-bathroom-stone.jpg",
+          "alt": "Stone-patterned tile wall with a black shelf",
+          "width": 651,
+          "height": 721,
+          "fx": 50,
+          "fy": 50,
+          "label": "Walls",
+          "note": "Large tiles keep the joints few, so the pattern reads as one surface."
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "is_demo": true,
+      "sort": 3
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000004",
+      "slug": "fireside-living-room",
+      "title": "Fireside Living Room",
+      "category_id": "00000001-0000-4000-8000-000000000001",
+      "anchor": "The fireplace wall",
+      "anchor_note": "Bare plaster and a black hearth. Every seat turns towards it.",
+      "anchor_x": 51,
+      "anchor_y": 50,
+      "summary": "Timber frames, bare plaster and one large painting, arranged around the hearth.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/oak-plaster-living-room.jpg",
+          "alt": "Living room with timber-framed windows, a plaster chimney wall and a green abstract painting",
+          "width": 2560,
+          "height": 1707,
+          "fx": 50,
+          "fy": 45,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/oak-plaster-living-room-walls.jpg",
+          "alt": "Bare plaster chimney wall beside an oak-framed door",
+          "width": 1224,
+          "height": 1224,
+          "fx": 50,
+          "fy": 50,
+          "label": "Walls",
+          "note": "The plaster stays bare, so the fireplace and the timber do the work."
+        },
+        {
+          "path": "/demo/oak-plaster-living-room-vase.jpg",
+          "alt": "Tall white pot with green branches beside a window",
+          "width": 816,
+          "height": 770,
+          "fx": 50,
+          "fy": 50,
+          "label": "Styling",
+          "note": "One tall pot and loose green branches soften the corner."
+        },
+        {
+          "path": "/demo/oak-plaster-living-room-chair.jpg",
+          "alt": "Timber-framed armchair with a pale throw and patterned cushion",
+          "width": 612,
+          "height": 589,
+          "fx": 50,
+          "fy": 50,
+          "label": "Texture",
+          "note": "Dark woven upholstery, a pale throw and a patterned cushion."
+        },
+        {
+          "path": "/demo/oak-plaster-living-room-table.jpg",
+          "alt": "Timber coffee table with pale ceramics and books",
+          "width": 1292,
+          "height": 680,
+          "fx": 50,
+          "fy": 50,
+          "label": "Arrangement",
+          "note": "Low, pale objects keep the view across the room open."
+        }
+      ],
+      "featured": true,
+      "published": true,
+      "is_demo": true,
+      "sort": 4
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000005",
+      "slug": "cedar-room",
+      "title": "Cedar Room",
+      "category_id": "00000001-0000-4000-8000-000000000006",
+      "anchor": "The corner",
+      "anchor_note": "The boards turn the corner in one line, so the room feels carved from a single piece.",
+      "anchor_x": 55,
+      "anchor_y": 34,
+      "summary": "One timber on every surface, with low light and a window to the trees.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/cedar-sauna.jpg",
+          "alt": "Cedar sauna with slatted benches and a window to trees",
+          "width": 2560,
+          "height": 1707,
+          "fx": 42,
+          "fy": 50,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/cedar-sauna-slats.jpg",
+          "alt": "Cedar wall boards with slatted back rests",
+          "width": 1442,
+          "height": 688,
+          "fx": 50,
+          "fy": 50,
+          "label": "Walls",
+          "note": "Boards run around the corner in one unbroken line."
+        },
+        {
+          "path": "/demo/cedar-sauna-bench.jpg",
+          "alt": "Slatted cedar bench with a wooden bucket",
+          "width": 1391,
+          "height": 721,
+          "fx": 50,
+          "fy": 50,
+          "label": "Finishes",
+          "note": "Open slats on the benches, edged in the same cedar."
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "is_demo": true,
+      "sort": 5
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000006",
+      "slug": "gathering-table",
+      "title": "Gathering Table",
+      "category_id": "00000001-0000-4000-8000-000000000004",
+      "anchor": "The ring of light",
+      "anchor_note": "A wide ring, hung low, marks the table as the centre of an open room.",
+      "anchor_x": 48,
+      "anchor_y": 25,
+      "summary": "An open room where the table, the light above it and the window behind all share one centre line.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/long-table-dining-room.jpg",
+          "alt": "Open dining room with a long timber table, a ring chandelier and tall black-framed windows",
+          "width": 2560,
+          "height": 1707,
+          "fx": 50,
+          "fy": 58,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/long-table-dining-room-arrangement.jpg",
+          "alt": "Long timber dining table with curved chairs on a pale rug",
+          "width": 1700,
+          "height": 1134,
+          "fx": 50,
+          "fy": 50,
+          "label": "Arrangement",
+          "note": "The table sits on the centre line of the window, with room to walk all the way round."
+        },
+        {
+          "path": "/demo/long-table-dining-room-light.jpg",
+          "alt": "Brass ring chandelier with glass shades in front of a window",
+          "width": 1190,
+          "height": 906,
+          "fx": 50,
+          "fy": 50,
+          "label": "Light",
+          "note": "One ring of light, hung low, gathers the table. The daylight does the rest."
+        },
+        {
+          "path": "/demo/long-table-dining-room-walls.jpg",
+          "alt": "White walls with black-framed windows",
+          "width": 1496,
+          "height": 1269,
+          "fx": 50,
+          "fy": 50,
+          "label": "Walls",
+          "note": "White walls and wide white trim let the black window frames draw the lines."
+        },
+        {
+          "path": "/demo/long-table-dining-room-finishes.jpg",
+          "alt": "Timber table edge, chairs and a clay pot",
+          "width": 1020,
+          "height": 907,
+          "fx": 50,
+          "fy": 50,
+          "label": "Finishes",
+          "note": "Pale chairs beside a darker table, so the timbers contrast and nothing looks matched."
+        },
+        {
+          "path": "/demo/long-table-dining-room-texture.jpg",
+          "alt": "Pale woven rug under a timber table",
+          "width": 1496,
+          "height": 725,
+          "fx": 50,
+          "fy": 50,
+          "label": "Texture",
+          "note": "A flat, open weave underfoot marks the dining area without closing it in."
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "is_demo": true,
+      "sort": 6
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000007",
+      "slug": "woven-living-room",
+      "title": "Woven Living Room",
+      "category_id": "00000001-0000-4000-8000-000000000001",
+      "anchor": "The two mirrors",
+      "anchor_note": "Two woven circles, hung off-centre, give a quiet wall its weight.",
+      "anchor_x": 54,
+      "anchor_y": 38,
+      "summary": "Rattan, linen, wool and jute, kept to one calm range of colour.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/woven-neutrals-living-room.jpg",
+          "alt": "Pale living room with woven wall mirrors, a linen sofa and a textured rug",
+          "width": 2560,
+          "height": 1875,
+          "fx": 48,
+          "fy": 62,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/woven-neutrals-living-room-mirrors.jpg",
+          "alt": "Two round woven mirrors on a pale wall",
+          "width": 1800,
+          "height": 1387,
+          "fx": 50,
+          "fy": 50,
+          "label": "Walls",
+          "note": "Two woven mirrors, hung off-centre, take the place of a painting."
+        },
+        {
+          "path": "/demo/woven-neutrals-living-room-texture.jpg",
+          "alt": "Sofa with knitted and tasselled cushions",
+          "width": 1800,
+          "height": 1041,
+          "fx": 50,
+          "fy": 50,
+          "label": "Texture",
+          "note": "Knots, tassels and loose knits keep one colour interesting."
+        },
+        {
+          "path": "/demo/woven-neutrals-living-room-floor.jpg",
+          "alt": "Pale armchair and knitted stool on a soft rug",
+          "width": 1800,
+          "height": 1385,
+          "fx": 50,
+          "fy": 50,
+          "label": "Arrangement",
+          "note": "A chair and a soft stool turn towards the sofa and close the circle."
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "is_demo": true,
+      "sort": 7
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000008",
+      "slug": "slat-wall-kitchen",
+      "title": "Slat Wall Kitchen",
+      "category_id": "00000001-0000-4000-8000-000000000003",
+      "anchor": "The oak slats",
+      "anchor_note": "A lit strip of slats turns the working wall into the feature.",
+      "anchor_x": 18,
+      "anchor_y": 47,
+      "summary": "Pale cabinets, a dark island and a line of warm oak between them.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/slatted-oak-kitchen.jpg",
+          "alt": "Pale kitchen with an oak slat wall and a dark island",
+          "width": 2560,
+          "height": 2560,
+          "fx": 55,
+          "fy": 60,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/slatted-oak-kitchen-wall.jpg",
+          "alt": "Oak slats lit from above",
+          "width": 1133,
+          "height": 670,
+          "fx": 50,
+          "fy": 50,
+          "label": "Walls",
+          "note": "Oak slats, lit from above, turn a working wall into the main feature."
+        },
+        {
+          "path": "/demo/slatted-oak-kitchen-cabinet.jpg",
+          "alt": "Glass-fronted cabinet with lit shelves",
+          "width": 1288,
+          "height": 876,
+          "fx": 50,
+          "fy": 50,
+          "label": "Light",
+          "note": "Glass doors with light behind them break up a long run of cabinets."
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "is_demo": true,
+      "sort": 8
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000009",
+      "slug": "gable-washroom",
+      "title": "Gable Washroom",
+      "category_id": "00000001-0000-4000-8000-000000000005",
+      "anchor": "The long vanity",
+      "anchor_note": "Reclaimed timber runs the full width under the sloping ceiling.",
+      "anchor_x": 52,
+      "anchor_y": 70,
+      "summary": "Old timber, dark stone and deep green under a pitched roof.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/gable-bathroom.jpg",
+          "alt": "Bathroom under a gabled ceiling with a reclaimed timber vanity and stone basins",
+          "width": 2560,
+          "height": 1707,
+          "fx": 52,
+          "fy": 60,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/gable-bathroom-basin.jpg",
+          "alt": "Two stone basins on a timber vanity with woven baskets",
+          "width": 1134,
+          "height": 687,
+          "fx": 50,
+          "fy": 50,
+          "label": "Finishes",
+          "note": "Rough stone basins on a dark top, over timber that shows its age."
+        },
+        {
+          "path": "/demo/gable-bathroom-towels.jpg",
+          "alt": "Deep green towels on a rail",
+          "width": 463,
+          "height": 619,
+          "fx": 50,
+          "fy": 50,
+          "label": "Colour",
+          "note": "The green appears twice, in the towels and the rug, and nowhere else."
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "is_demo": true,
+      "sort": 9
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000010",
+      "slug": "dusk-bathroom",
+      "title": "Dusk Bathroom",
+      "category_id": "00000001-0000-4000-8000-000000000005",
+      "anchor": "The bath",
+      "anchor_note": "It stands clear of every wall, so the room is arranged around it.",
+      "anchor_x": 31,
+      "anchor_y": 80,
+      "summary": "White on white, with one narrow window and large green leaves.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/twilight-bathroom.jpg",
+          "alt": "White bathroom with a freestanding bath and a narrow window at dusk",
+          "width": 2560,
+          "height": 1709,
+          "fx": 38,
+          "fy": 55,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/twilight-bathroom-bath.jpg",
+          "alt": "Freestanding white bath with a timber tray",
+          "width": 1288,
+          "height": 757,
+          "fx": 50,
+          "fy": 50,
+          "label": "Arrangement",
+          "note": "The bath stands clear of the walls, with space on every side."
+        },
+        {
+          "path": "/demo/twilight-bathroom-sill.jpg",
+          "alt": "Green leaves beside a narrow window at dusk",
+          "width": 927,
+          "height": 723,
+          "fx": 50,
+          "fy": 50,
+          "label": "Styling",
+          "note": "Large leaves beside the window bring the outside in."
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "is_demo": true,
+      "sort": 10
+    },
+    {
+      "id": "00000003-0000-4000-9000-000000000011",
+      "slug": "steam-corner",
+      "title": "Steam Corner",
+      "category_id": "00000001-0000-4000-8000-000000000006",
+      "anchor": "The stove",
+      "anchor_note": "A round column of stones, set in the corner like a piece of furniture.",
+      "anchor_x": 53,
+      "anchor_y": 58,
+      "summary": "Timber boards, rough stone and daylight through steam.",
+      "notes": "",
+      "images": [
+        {
+          "path": "/demo/steam-stone-sauna.jpg",
+          "alt": "Sauna stove filled with stones, with steam rising",
+          "width": 1707,
+          "height": 2560,
+          "fx": 50,
+          "fy": 62,
+          "label": "",
+          "note": ""
+        },
+        {
+          "path": "/demo/steam-stone-sauna-stones.jpg",
+          "alt": "Dark stones inside a timber ring",
+          "width": 1443,
+          "height": 566,
+          "fx": 50,
+          "fy": 50,
+          "label": "Finishes",
+          "note": "A smooth timber ring around rough stone."
+        },
+        {
+          "path": "/demo/steam-stone-sauna-steam.jpg",
+          "alt": "Steam in front of timber walls",
+          "width": 1649,
+          "height": 927,
+          "fx": 50,
+          "fy": 50,
+          "label": "Light",
+          "note": "Daylight from one window catches the steam."
+        }
+      ],
+      "featured": false,
+      "published": true,
+      "is_demo": true,
+      "sort": 11
+    }
+  ],
+  "services": [
+    {
+      "id": "00000004-0000-4000-9000-000000000001",
+      "title": "Wall treatments",
+      "description": "Plaster, panelling, slats, tile, paint and paper.",
+      "image": {
+        "path": "/demo/slatted-oak-kitchen-wall.jpg",
+        "alt": "Oak slats lit from above",
+        "width": 1133,
+        "height": 670,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 1
+    },
+    {
+      "id": "00000004-0000-4000-9000-000000000002",
+      "title": "Complete interior decoration",
+      "description": "A whole room or a whole home, planned and finished as one piece of work.",
+      "image": {
+        "path": "/demo/oak-plaster-living-room.jpg",
+        "alt": "Living room with timber-framed windows, a plaster chimney wall and a green abstract painting",
+        "width": 2560,
+        "height": 1707,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 2
+    },
+    {
+      "id": "00000004-0000-4000-9000-000000000003",
+      "title": "Lighting",
+      "description": "Daylight, lamps and ceiling lights, planned together for day and night.",
+      "image": {
+        "path": "/demo/charcoal-city-bedroom-light.jpg",
+        "alt": "Brass ceiling light with bare bulbs",
+        "width": 927,
+        "height": 927,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 3
+    },
+    {
+      "id": "00000004-0000-4000-9000-000000000004",
+      "title": "Furniture arrangement",
+      "description": "Where each piece goes, how you move around it and what it faces.",
+      "image": {
+        "path": "/demo/woven-neutrals-living-room-floor.jpg",
+        "alt": "Armchair and stool arranged around a sofa",
+        "width": 1800,
+        "height": 1385,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 4
+    },
+    {
+      "id": "00000004-0000-4000-9000-000000000005",
+      "title": "Finishes and textures",
+      "description": "Timber, stone, metal and fabric, chosen side by side.",
+      "image": {
+        "path": "/demo/stone-timber-bathroom-vanity.jpg",
+        "alt": "Black basin top over timber drawers",
+        "width": 926,
+        "height": 876,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 5
+    },
+    {
+      "id": "00000004-0000-4000-9000-000000000006",
+      "title": "Space styling",
+      "description": "Objects, plants, cushions and books, placed so the room feels lived in.",
+      "image": {
+        "path": "/demo/smoked-oak-kitchen-arrangement.jpg",
+        "alt": "Pots and green branches on a stone island",
+        "width": 721,
+        "height": 687,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 6
+    }
+  ],
+  "details": [
+    {
+      "id": "00000005-0000-4000-9000-000000000001",
+      "title": "Open shelf with ceramics and a trailing plant",
+      "image": {
+        "path": "/demo/smoked-oak-kitchen-shelf.jpg",
+        "alt": "Open shelf with ceramics and a trailing plant",
+        "width": 309,
+        "height": 447,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 1
+    },
+    {
+      "id": "00000005-0000-4000-9000-000000000002",
+      "title": "Two round woven mirrors",
+      "image": {
+        "path": "/demo/woven-neutrals-living-room-mirrors.jpg",
+        "alt": "Two round woven mirrors",
+        "width": 1800,
+        "height": 1387,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 2
+    },
+    {
+      "id": "00000005-0000-4000-9000-000000000003",
+      "title": "Tall white pot with green branches",
+      "image": {
+        "path": "/demo/oak-plaster-living-room-vase.jpg",
+        "alt": "Tall white pot with green branches",
+        "width": 816,
+        "height": 770,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 3
+    },
+    {
+      "id": "00000005-0000-4000-9000-000000000004",
+      "title": "Brass ceiling light",
+      "image": {
+        "path": "/demo/charcoal-city-bedroom-light.jpg",
+        "alt": "Brass ceiling light",
+        "width": 927,
+        "height": 927,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 4
+    },
+    {
+      "id": "00000005-0000-4000-9000-000000000005",
+      "title": "Black basins over timber drawers",
+      "image": {
+        "path": "/demo/stone-timber-bathroom-vanity.jpg",
+        "alt": "Black basins over timber drawers",
+        "width": 926,
+        "height": 876,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 5
+    },
+    {
+      "id": "00000005-0000-4000-9000-000000000006",
+      "title": "Clay pot on a timber table",
+      "image": {
+        "path": "/demo/long-table-dining-room-finishes.jpg",
+        "alt": "Clay pot on a timber table",
+        "width": 1020,
+        "height": 907,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 6
+    },
+    {
+      "id": "00000005-0000-4000-9000-000000000007",
+      "title": "Two pots on a stone island",
+      "image": {
+        "path": "/demo/smoked-oak-kitchen-arrangement.jpg",
+        "alt": "Two pots on a stone island",
+        "width": 721,
+        "height": 687,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 7
+    },
+    {
+      "id": "00000005-0000-4000-9000-000000000008",
+      "title": "Armchair with a patterned cushion",
+      "image": {
+        "path": "/demo/oak-plaster-living-room-chair.jpg",
+        "alt": "Armchair with a patterned cushion",
+        "width": 612,
+        "height": 589,
+        "fx": 50,
+        "fy": 50
+      },
+      "published": true,
+      "sort": 8
+    }
+  ],
+  "testimonials": [],
+  "before_after": []
+}

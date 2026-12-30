@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-mist: #eceef2;
+  --color-ink: #14183d;
+  --color-steel: #b3bbd1;
+  --color-pepper: #d2361a;
+  --color-danger: #a3200c;
+  --font-display: var(--font-funnel-display), Arial, sans-serif;
+  --font-text: var(--font-funnel-sans), Arial, sans-serif;
+  --ease-wall: cubic-bezier(0.76, 0, 0.18, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-mist);
+    color: var(--color-ink);
+    scrollbar-gutter: stable;
+  }
+  body {
+    font-family: var(--font-text);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--color-pepper);
+    color: var(--color-white);
+  }
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+  button:not(:disabled),
+  summary,
+  select {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+    text-wrap: balance;
+  }
+  .page {
+    padding-inline: clamp(1.25rem, 2.4vw, 3rem);
+  }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 3.25rem;
+    padding: 0.5rem 1.5rem;
+    background: var(--color-ink);
+    color: var(--color-white);
+    transition: background-color 0.25s;
+  }
+  .button:hover {
+    background: #2b3276;
+  }
+  .button-pepper {
+    background: var(--color-pepper);
+  }
+  .button-pepper:hover {
+    background: #ab2911;
+  }
+  .button-light {
+    background: var(--color-white);
+    color: var(--color-ink);
+  }
+  .button-light:hover {
+    background: var(--color-steel);
+  }
+  .link {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+  /* The wall grid: every page is ruled into three columns on phones and six on larger screens. */
+  .ruled {
+    --rule: rgb(20 24 61 / 0.11);
+    --columns: 3;
+    background-image: repeating-linear-gradient(to right, var(--rule) 0 1px, transparent 1px calc(100% / var(--columns)));
+  }
+  .ruled-dark {
+    --rule: rgb(255 255 255 / 0.13);
+  }
+  @media (min-width: 48rem) {
+    .ruled {
+      --columns: 6;
+    }
+  }
+}
+
+/* ---------- Opening ---------- */
+.opening {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: var(--color-white);
+  background: var(--color-ink);
+  perspective: 1600px;
+  /* If scripts never start, the opening clears by itself. */
+  animation: opening-failsafe 0.5s 6s forwards;
+}
+.opening[data-ready] {
+  background: none;
+  animation: none;
+}
+.opening-panel {
+  position: absolute;
+  inset-block: 0;
+  width: calc(100% / 6 + 1px);
+  background: var(--color-ink);
+  backface-visibility: hidden;
+}
+.opening:not([data-ready]) .opening-mark {
+  visibility: hidden;
+}
+html[data-opened] .opening {
+  display: none;
+}
+@keyframes opening-failsafe {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* ---------- Pivoting wall ---------- */
+.pivot-stage {
+  perspective: 2200px;
+  background: var(--color-ink);
+}
+.pivot-panel {
+  position: absolute;
+  inset-block: 0;
+  width: calc(100% / 6);
+  transform-style: preserve-3d;
+}
+.pivot-face {
+  position: absolute;
+  inset: 0 -0.5px;
+  overflow: hidden;
+  backface-visibility: hidden;
+}
+.pivot-back {
+  transform: rotateY(180deg);
+}
+.pivot-view {
+  position: absolute;
+  inset-block: 0;
+  width: 600%;
+}
+
+/* ---------- Plumb line ---------- */
+.plumb {
+  position: absolute;
+  top: 0;
+  width: 0;
+  transform-origin: top;
+  color: var(--color-white);
+  pointer-events: none;
+}
+.plumb-drop {
+  height: 100%;
+  clip-path: inset(0 -40px 100% -40px);
+}
+.plumb[data-dropped="true"] .plumb-drop {
+  clip-path: inset(0 -40px -40px -40px);
+  transition: clip-path 1.1s cubic-bezier(0.6, 0, 0.3, 1);
+}
+.plumb[data-dropped="true"] {
+  animation: plumb-sway 2.6s 0.75s cubic-bezier(0.3, 0, 0.3, 1);
+}
+@keyframes plumb-sway {
+  0% { transform: rotate(0); }
+  15% { transform: rotate(1.6deg); }
+  38% { transform: rotate(-1.1deg); }
+  60% { transform: rotate(0.6deg); }
+  80% { transform: rotate(-0.25deg); }
+  100% { transform: rotate(0); }
+}
+
+/* ---------- Service cells ---------- */
+.cell-photo {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.7s var(--ease-wall);
+}
+@media (hover: hover) {
+  .cell:hover .cell-photo {
+    clip-path: inset(0 0 0 0);
+  }
+  .cell:hover {
+    color: var(--color-white);
+  }
+}
+
+.snap-row {
+  scrollbar-width: none;
+}
+.snap-row::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+  }
+}
+
+/* Lenis smooth scrolling */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
